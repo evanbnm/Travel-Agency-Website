@@ -1,0 +1,70 @@
+[
+      {
+         "nom": "Mexique" ,
+         "image1": "mexique1.jpg",
+         "type": "large",
+         "prix": "350",
+         "description":"Découvrez la richesse culturelle et naturelle du Mexique, un pays haut en couleurs !<br><br>Explorez les pyramides majestueuses de Teotihuacan, profitez des plages paradisiaques de la Riviera Maya et plongez dans les cénotes mystérieux. Laissez-vous charmer par la cuisine mexicaine et la musique traditionnelle.<br><br>- Visite des sites archéologiques mayas et aztèques<br>- Détente sur les plages de sable blanc<br>- Découverte des traditions mexicaines<br><br><strong>Vivez un séjour vibrant au cœur du Mexique authentique !</strong>",
+         "image2": "mexique2.jpg",
+         "image3": "mexique3.jpeg",
+         "animal": "dog",
+         "children": "yes"
+      },
+      {
+         "nom": "Californie" ,
+         "image1": "californie1.jpg",
+         "type": "large",
+         "prix": "800",
+         "description": "Plongez dans le rêve californien, entre plages dorées et villes mythiques !<br><br>Explorez San Francisco et son emblématique Golden Gate, flânez sur les plages de Malibu et découvrez la magie de Hollywood. Parcourez les paysages grandioses de Yosemite et la côte sauvage de Big Sur.<br><br>- Découverte des parcs nationaux<br>- Expériences culturelles à Los Angeles et San Francisco<br>- Immersion dans l’ambiance décontractée de la côte ouest<br><br><strong>Vivez une aventure unique sous le soleil de Californie !</strong>",
+         "image2": "californie2.jpg",
+         "image3": "californie3.jpg",
+         "animal": "cat",
+         "children": "yes"
+      },
+      {
+        "nom": "Inde" ,
+        "image1": "inde1.jpg",
+        "type": "petit",
+        "prix": "150",
+        "description": "Laissez-vous transporter par l’effervescence et la spiritualité de l’Inde !<br><br>Admirez le majestueux Taj Mahal, explorez les palais et forts du Rajasthan et plongez dans l’ambiance colorée des marchés locaux. Découvrez la sérénité des backwaters du Kerala et l'énergie débordante des grandes villes comme Mumbai et Delhi.<br><br>- Visite des trésors architecturaux<br>- Immersion dans la culture et la cuisine indienne<br>- Découverte des paysages variés, des montagnes aux plages<br><br><strong>Offrez-vous une expérience magique au cœur de l'Inde millénaire !</strong>",
+        "image2": "inde2.jpg",
+        "image3": "inde3.jpg",
+        "animal": "no-animal",
+        "children": "yes"
+      },
+      {
+        "nom": "Norvège" ,
+        "image1": "norvege1.jpg",
+        "type": "petit",
+        "prix": "900",
+        "description": "Découvrez la magie de la Norvège : une aventure entre fjords et aurores boréales !<br><br>Plongez dans un décor enchanteur où nature et sérénité s’unissent. Explorez les célèbres fjords norvégiens, classés au patrimoine mondial de l'UNESCO, admirez les aurores boréales danser dans le ciel arctique, et laissez-vous charmer par les villages pittoresques nichés au bord des eaux cristallines.<br><br>- Observation des aurores boréales<br>- Découverte des fjords mythiques<br>- Activités typiques : traîneau à chiens, pêche nordique, et plus encore !<br><br><strong>Prêt à vivre une escapade unique au cœur de la nature nordique ? Réservez dès maintenant !</strong>",
+        "image2": "norvege2.jpg",
+        "image3": "norvege3.jpg",
+        "animal": "dog",
+        "children": "no"
+      },
+
+      {
+        "nom": "Afrique du Sud" ,
+        "image1": "afrique1.jpg",
+        "type": "petit",
+        "prix": "500",
+        "description": "Partez à l’aventure en Afrique du Sud, terre de contrastes et de merveilles naturelles !<br><br>Découvrez la beauté sauvage des safaris, les paysages époustouflants de la Route des Jardins et l’histoire fascinante de Cape Town. Goûtez aux vins renommés de Stellenbosch et imprégnez-vous de la culture vibrante de ce pays.<br><br>- Safaris au cœur du Kruger National Park<br>- Visite du Cap de Bonne-Espérance<br>- Rencontre avec une faune exceptionnelle<br><br><strong>Vivez un voyage inoubliable sur la terre arc-en-ciel !</strong>",
+        "image2": "afrique2.jpg",
+        "image3": "afrique3.jpg",
+        "animal": "no-animal",
+        "children": "no"
+      },
+      {
+        "nom": "Paris" ,
+        "image1": "paris1.jpg",
+        "type": "petit",
+        "prix": "150",
+        "description":"Découvrez l'élégance intemporelle de Paris, la Ville Lumière !<br><br>Promenez-vous le long des Champs-Élysées, admirez la majestueuse Tour Eiffel et explorez les musées emblématiques comme le Louvre. Laissez-vous séduire par l’atmosphère romantique des cafés parisiens et les boutiques de luxe.<br><br>- Visite de monuments historiques<br>- Croisière sur la Seine<br>- Découverte de la gastronomie française<br><br><strong>Offrez-vous une escapade inoubliable au cœur de la capitale française !</strong>",
+        "image2": "paris2.jpg",
+        "image3": "paris3.jpg",
+        "animal": "no-animal",
+         "children": "yes" 
+      }
+      
+]

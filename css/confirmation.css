@@ -1,0 +1,182 @@
+/* Importation de la police personnalisée */
+@import url(https://fonts.googleapis.com/css?family=Montserrat);
+
+/* Réinitialisation de base */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  height: 100%;
+  /* Image de fond uniquement en cas de fallback */
+  /* Combinaison de dégradé + motif d'image en arrière-plan */
+  background-image: url('/images/confirmation.jpeg');
+  background-attachment: fixed;
+}
+
+form {
+  height: 90vh;
+}
+
+body {
+  font-family: montserrat, arial, verdana;
+}
+
+/* Styles du formulaire */
+#msform {
+  width: 400px;
+  margin: 0 auto;
+  margin-top: 17vh;
+  text-align: center;
+  position: relative;
+}
+
+#msform fieldset {
+  background: white;
+  border: 0 none;
+  border-radius: 3px;
+  box-shadow: 0 0 15px 1px rgba(0, 0, 0, 0.4);
+  padding: 20px 30px;
+  box-sizing: border-box;
+  width: 80%;
+  margin: 0 10%;
+  /* Empilement des fieldsets les uns au-dessus des autres */
+  position: relative;
+}
+
+/* Masquer tous les fieldsets sauf le premier */
+#msform fieldset:not(:first-of-type) {
+  display: none;
+}
+
+/* Styles des inputs et textarea */
+#msform input,
+#msform textarea {
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  margin-bottom: 10px;
+  margin-left: -0.1vh;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: montserrat;
+  color: #2C3E50;
+  font-size: 13px;
+}
+
+/* Styles des boutons */
+#msform .action-button {
+  width: 100px;
+  background: #f1c40f;
+  font-weight: bold;
+  color: white;
+  border: 0 none;
+  border-radius: 1px;
+  cursor: pointer;
+  padding: 10px;
+  margin: 10px 5px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+#msform .action-button:hover {
+  background-color: #f39c12;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Styles des titres */
+.fs-title {
+  font-size: 15px;
+  text-transform: uppercase;
+  color: #2C3E50;
+  margin-bottom: 10px;
+}
+
+.fs-subtitle {
+  font-weight: normal;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.fs-subtitle1 {
+  font-weight: normal;
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 5px;
+  text-align: left;
+}
+
+/* Groupe de boutons radio */
+.radio-group {
+  display: flex; /* Utilise un conteneur flexible */
+  justify-content: center; /* Centre horizontalement les éléments */
+  align-items: center; /* Aligne verticalement les éléments */
+  gap: 100px; /* Ajoute un espacement entre les éléments */
+}
+
+.fs-subtitle2 {
+  font-weight: normal;
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+/* Barre de progression */
+#progressbar {
+  margin-bottom: 30px;
+  overflow: hidden;
+  /* Compteurs CSS pour numéroter les étapes */
+  counter-reset: step;
+}
+
+#progressbar li {
+  list-style-type: none;
+  color: white;
+  text-transform: uppercase;
+  font-size: 9px;
+  width: 33.33%;
+  float: left;
+  position: relative;
+}
+
+#progressbar li:before {
+  margin-top: 100px;
+  content: counter(step);
+  counter-increment: step;
+  width: 20px;
+  line-height: 20px;
+  display: block;
+  font-size: 10px;
+  color: #333;
+  background: white;
+  border-radius: 3px;
+  margin: 0 auto 5px auto;
+}
+
+/* Connecteurs de la barre de progression */
+#progressbar li:after {
+  content: '';
+  width: 100%;
+  height: 2px;
+  background: white;
+  position: absolute;
+  left: -50%;
+  top: 9px;
+  z-index: -1;
+  /* Le mettre derrière les numéros */
+}
+
+#progressbar li:first-child:after {
+  /* Connecteur non nécessaire avant la première étape */
+  content: none;
+}
+
+/* Marquage des étapes actives/complétées en vert */
+/* Le numéro de l'étape et le connecteur avant = vert */
+#progressbar li.active:before,
+#progressbar li.active:after {
+  background: #f1c40f;
+  color: white;
+}

@@ -1,0 +1,360 @@
+/* Appliquer un défilement fluide à la page */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Ajouter une marge supérieure au corps de la page */
+body {
+    margin-top: 10vh;
+}
+
+/* Style pour la section de démarrage */
+#start-index {
+    background-image: url('/images/bg.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: top;
+    height: 90vh;
+}
+
+/* Style pour les images dans la section de démarrage */
+#start-index img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Style pour la page de voyage */
+#pageVoyage {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-gap: 10px;
+    margin-top: 10px;
+}
+
+/* Style pour les grandes cartes de voyage */
+.voyage.large {
+    grid-column: span 2;
+    position: relative;
+}
+
+/* Style pour les petites cartes de voyage */
+.voyage.petit {
+    grid-column: span 1;
+    position: relative;
+}
+
+/* Style pour les images des cartes de voyage */
+.voyage img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Style pour les titres des cartes de voyage */
+.voyage h1 {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 40px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    opacity: 1;
+    transition: top 0.5s ease;
+}
+
+/* Animation du titre au survol de la carte de voyage */
+.voyage:hover h1 {
+    top: 15%;
+}
+
+/* Afficher le bouton au survol de la carte de voyage */
+.voyage:hover a {
+    opacity: 1;
+}
+
+/* Style pour les boutons */
+.bouton {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 80px;
+    text-decoration: none;
+    background-color: #f1c40f;
+    color: white;
+    font-size: 18px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transition: all 0.5s ease;
+}
+
+/* Changer la couleur et l'ombre du bouton au survol */
+.bouton:hover {
+    background-color: #f39c12;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Effet de clic sur le bouton */
+.bouton:active {
+    transform: translate(-50%, 2px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Style pour l'image de voyage */
+#voyageimage {
+    width: 500px;
+    height: 250px;
+}
+
+/* Style pour le menu de navigation */
+#header nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    background-color: rgb(0, 0, 0);
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+}
+
+#logo_titre {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 1vh;
+}
+
+/* Style pour le logo */
+#banane {
+    margin: 2vh;
+    margin-left: 3vh;
+    margin-top: 2vh;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+/* Style pour le titre */
+#titre {
+    font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    letter-spacing: -0, 022em;
+    color: rgb(255, 255, 255);
+    font-size: 0.5em;
+    text-shadow: 2px 2px rgba(255, 255, 255, 0);
+    word-spacing: 5px;
+    text-shadow: rgb(70, 0, 144);
+    margin: 1vh;
+    margin-top: -2.5vh;
+    display: flex;
+    justify-content: left;
+    align-items: center
+}
+
+/* Style pour le panier */
+#panier {
+    padding: 10px;
+    margin-bottom: 1vh;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+
+/* Style pour le pied de page */
+#footer nav {
+    display: flex;
+    background-color: black;
+    bottom: 0px;
+    min-width: 100%;
+}
+
+/* Style pour la section "À propos" */
+#apropos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#map {
+    margin: 6vh;
+}
+
+#textcontact {
+    margin-top: 15vh;
+    margin-left: 7vh;
+}
+
+/* Style pour les crédits */
+#credit {
+    display: flex;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Style pour la section de réservation */
+#reservation {
+    display: grid;
+    grid-template-columns: 35% 35% 30%;
+    background-color: rgb(239, 239, 239);
+}
+
+/* Style pour la description */
+#description {
+    margin: 3vh;
+    grid-column: 1;
+    font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    background-color: white;
+    margin-right: 20%;
+}
+
+/* Style pour la section d'image */
+#image-section {
+    width: 100%;
+    height: 50vh;
+    overflow: hidden;
+}
+
+/* Style pour les images dans la section d'image */
+#image-section img {
+    background-image: url('voyageimage');
+    background-attachment: fixed;
+    width: 100%;
+    height: 50vh;
+    object-fit: cover;
+    object-position: auto;
+    display: block;
+}
+
+/* Style pour le titre de voyage */
+#TitreVoyage {
+    margin-left: 26vh;
+    margin-top: 3vh;
+}
+.carousel {
+    margin-top: 15vh;
+}
+/* Style pour la section de voyage */
+#voyage {
+    margin: 3vh;
+    grid-column: 1/3;
+    font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    background-color: white;
+}
+
+/* Style pour la section de personnalisation */
+#personnalisation {
+    margin: 3vh;
+    grid-column: 3;
+    align-items: center;
+    font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    background-color: white;
+}
+
+/* Style pour les éléments de réservation */
+#reservation h2,
+h3,
+label,
+button,
+input,
+p {
+    margin: 2vh;
+}
+
+/* Style pour le prix total */
+#prix_total {
+    font-weight: bold;
+    color: #d9534f;
+}
+
+/* Style pour le message d'erreur de date */
+#dateError {
+    color: red;
+    display: none;
+}
+
+/* Style pour le bouton d'enregistrement */
+#enregistrer {
+    grid-column: 2;
+    text-align: center;
+}
+
+/* Style pour la section de confirmation */
+#confirmation {
+    background-image: url('/images/confirmation.jpeg');
+    background-attachment: fixed;
+    height: 100%;
+    width: 100%;
+    font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    color: rgb(0, 0, 0);
+    object-fit: cover;
+    display: block;
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+/* Style pour les informations du voyageur */
+#Voyageur {
+    background-color: rgba(52, 52, 52, 0.695);
+    border: 0.2px solid rgba(0, 0, 0, 0.342);
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+}
+
+/* Style pour les coordonnées */
+#coordonnée {
+    color: white;
+    background-color: rgba(52, 52, 52, 0.695);
+    border: 0.2px solid rgba(0, 0, 0, 0.342);
+    border-radius: 25px;
+    text-align: center;
+}
+
+/* Style pour les coordonnées B */
+#coordonéeB {
+    color: white;
+    background-color: rgba(52, 52, 52, 0.695);
+    border: 0.2px solid rgba(0, 0, 0, 0.342);
+    border-radius: 25px;
+    text-align: center;
+}
+
+/* Style pour une seule colonne sur les petites fenêtres */
+@media (max-width: 1200px) {
+    #pageVoyage {
+        grid-template-columns: 1fr;
+    }
+
+    #reservation {
+        grid-template-columns: 1fr;
+    }
+
+    #confirmation {
+        grid-template-columns: 1fr;
+    }
+
+    #totalPanier {
+        grid-template-columns: 1fr;
+    }
+
+    #description,
+    #voyage,
+    #personnalisation {
+        grid-column: 1;
+        margin-right: 0;
+    }
+
+    .voyage.large {
+        grid-column: 1;
+    }
+}
+

@@ -1,0 +1,117 @@
+/* Style global du filtre */
+#filter {
+  background-color: #ffffff;
+  border-radius: 0px;
+  max-width: 100%;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #333;
+
+  display: flex;
+  align-items: center; /* Aligner les éléments sur la même ligne */
+  justify-content: space-around; /* Espacer les éléments */
+  flex-wrap: wrap; /* Permet de passer à la ligne suivante si nécessaire */
+
+  position: -webkit-sticky; /* Pour les navigateurs WebKit */
+  position: sticky;
+  top: 80px;
+  z-index: 1000;
+}
+
+/* Chaque groupe de filtres */
+#filter > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+
+/* Labels */
+#filter label {
+  font-weight: bold;
+  color: #555;
+}
+
+/* Sélecteurs et champs */
+#filter select,
+#filter input[type="range"] {
+  padding: 5px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #fff;
+}
+
+/* Boutons radio */
+.radio-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.radio-group input[type="radio"] {
+  accent-color: #f1c40f; /* Couleur moderne */
+  cursor: pointer;
+}
+
+.radio-group label {
+  font-weight: normal;
+  margin: 0;
+}
+
+/* Range slider */
+#filter-prix input[type="range"] {
+  -webkit-appearance: none;
+  width: 150px;
+  height: 6px;
+  background: #ffe6bd;
+  border-radius: 5px;
+  outline: none;
+}
+
+#filter-prix input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 15px;
+  height: 15px;
+  background: #f1c40f;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#filter-prix {
+  display: flex;
+}
+
+#price-values {
+  font-size: 14px;
+  color: #555;
+}
+
+
+.action-button {
+  background-color: #f1c40f;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.action-button:hover {
+  background-color: #f39c12;
+}
+
+/* Responsive pour les petits écrans */
+@media (max-width: 768px) {
+  #filter {
+      flex-direction: column;
+      gap: 15px;
+  }
+
+  #filter > div {
+      justify-content: flex-start;
+      width: 100%;
+  }}

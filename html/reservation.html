@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation</title>
+
+    <link rel="icon" href="../images/logo_yellow.png" type="image/png">
+    <link rel="stylesheet" href="../css/loader.css">
+    <link rel="stylesheet" href="../css/normalize.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/slider.css">
+
+    <script src="../js/loader.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../js/header_footer.js" defer></script>
+    <script src="../js/voyage.js" defer></script>
+    <script src="../js/slider.js" defer></script>
+    
+</head>
+
+<body onload="loadHeaderFooter()"">
+    
+    <div class="loader-container">
+        <div class="loader"></div>
+    </div>
+    
+    <div id="header"></div>
+
+    <section aria-label="Newest Photos">
+        <div class="carousel" data-carousel>
+            <button class="carousel-button prev" data-carousel-button="prev">
+                < </button>
+                    <button class="carousel-button next" data-carousel-button="next"> > </button>
+                    <ul data-slides>
+                        <li class="slide" data-active>
+                            <img id="voyageimage1" src="../images/test.jpg" alt="Nature Image #1">
+                        </li>
+                        <li class="slide">
+                            <img id="voyageimage2" src="../images/test.jpg" alt="Nature Image #2">
+                        </li>
+                        <li class="slide">
+                            <img id="voyageimage3" src="../images/test.jpg" alt="Nature Image #3">
+                        </li>
+                    </ul>
+        </div>
+
+    </section>
+
+    <div id="TitreVoyage">
+        <h1>Destination : <span id="destination"></span></h1>
+        <div id="description"></div>
+    </div>
+
+
+
+    <section id="reservation">
+
+        <section id="voyage">
+
+            <div>
+                <h2>Options supplémentaires</h2>
+                <label><input type="checkbox" name="option" value="50"> Transport (+50€ / par personne)</label><br>
+                <label><input type="checkbox" name="option" value="15"> Petit déjeuner (+15€ / par personne)</label><br>
+                <label><input type="checkbox" name="option" value="100"> Activité (+100€ / par personne)</label><br>
+            </div>
+
+            <div>
+                <h2>Remise à zéro de la configuration du voyage</h2> 
+                <button id="reset">Réinitialiser</button>
+            </div>
+
+        </section>
+
+        <section id="personnalisation">
+            <h2>Personnalisation</h2>
+
+            <div>
+                <h3>Personnes</h3>
+                <label for="nbPersonnes">Nombre de personnes :</label>
+                <input type="number" id="nbPersonnes" name="nbPersonnes" value="2" min="1" required>
+
+                <h3>Enfants</h3>
+                <label for="nbEnfants">Nombre d'enfants :</label>
+                <input type="number" id="nbEnfants" name="nbEnfants" value="0" min="0">
+            </div>
+
+            <div>
+                <h3>Dates de voyage</h3>
+                <label for="dateDepart">Date de départ :</label>
+                <input type="date" id="dateDepart" name="dateDepart" required> <br>
+
+                <label for="dateArrivee">Date de retour :</label>
+                <input type="date" id="dateArrivee" name="dateArrivee" required>
+
+                <p id="dateError" style="color: red; display: none;">La date de retour doit être après la date de
+                    départ.</p>
+                
+                <p id="AdultsError" style="color: red; display: none;">Les enfants ne peuvent voyager
+                    sans être accompagnés d’un adulte</p>
+            </div>
+
+            <p>Prix total: <span id="prix_total"></span></p>
+            <button type="button" id="valider">Réserver</button>
+        </section>
+
+    </section>
+
+
+    <div id="footer"></div>
+
+
+</body>
+
+</html>

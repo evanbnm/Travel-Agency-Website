@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voyage Banane</title>
+
+    <link rel="icon" href="../images/logo_yellow.png" type="image/png">
+    <link rel="stylesheet" href="../css/loader.css">
+    <link rel="stylesheet" href="../css/normalize.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/filtre.css">
+    <link rel="stylesheet" href="../css/meteo.css">
+    
+    <script src="../js/loader.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../js/header_footer.js" defer></script>
+    <script src="../js/voyage.js" defer></script>
+    <script src="../js/filtre.js" defer></script>
+</head>
+
+<body onload="loadHeaderFooter()" onchange="loaderFilter()">
+
+  <div class="loader-container">
+    <div class="loader"></div>
+  </div>
+
+    <div id="header"></div>
+
+    <section id="start-index">
+        <img src="../images/text_home.png" alt="texte principal">
+    </section>
+
+    <div id="filter">
+        <!-- Section Animaux -->
+        <div id="filter-animal">
+          <label for="animal">Voyage avec un animal :</label>
+          <select id="animal" name="animal">
+            <option value="all">Tous</option>
+            <option value="dog">Chien</option>
+            <option value="cat">Chat</option>
+            <option value="all">Sans animal</option>
+          </select>
+        </div>
+
+        <!-- Section Enfants -->
+        <div id="filter-enfant">
+          <label for="children">Partir avec des enfants :</label>
+          <div class="radio-group">
+            <input type="radio" id="children-yes" name="children" value="yes">
+            <label for="children-yes">Oui</label>
+            <input type="radio" id="children-no" name="children" value="no" checked>
+            <label for="children-no">Non</label>
+          </div>
+        </div>
+
+          <!-- Section Fourchette de Prix -->
+        <div>
+          <div id="filter-prix">
+            <label for="price-range">Prix max. à la journée:</label>
+            <div class="range-container"></div>
+              <input type="range" id="price-max" class="price-range filter-input" min="100" max="990" step="10" value="990">
+            </div>
+            <div id="price-values">
+              <span id="min-value">0</span>€ - <span id="max-value">990</span>€
+            </div>
+          </div>
+        </div>
+
+    <section id="pageVoyage">
+
+        <template id="template">
+            <div class="voyage">
+                <h1>{{nom}}</h1>
+                <img src="../images/{{image1}}" alt="{{nom}}">
+                <div class ="weather">
+                  <span class="temp"></span>°C
+                </div>
+                <a class="bouton" href="reservation.html?destination={{lien}}">
+                    Réserver
+                </a>
+            </div>
+        </template>
+
+    </section>
+
+
+    <div id="footer"></div>
+
+</body>
+
+</html>

@@ -1,0 +1,38 @@
+
+/* Superposition de la météo sur l'image */
+.weather {
+    position: absolute;
+    top: 10px; /* Positionné un peu en haut de l'image */
+    left: 10px; /* Positionné un peu à gauche */
+    background: rgba(0, 0, 0, 0.5); /* Fond semi-transparent */
+    color: #fff; /* Texte blanc */
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s ease;
+}
+
+/* Ajouter une légère ombre à la météo pour la rendre plus lisible */
+.weather .temp {
+    font-size: 18px;
+    margin-right: 5px;
+}
+
+
+/* Responsive : ajustement pour les petits écrans */
+@media (max-width: 768px) {
+    .weather {
+        top: 8px;
+        left: 8px;
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+
+    .weather .temp {
+        font-size: 16px;
+    }
+}

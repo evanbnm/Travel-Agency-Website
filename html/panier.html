@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panier</title>
+
+    <script src="../js/loader.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../js/header_footer.js" defer></script>
+    <script src="../js/panier.js" defer></script>
+
+    <link rel="stylesheet" href="../css/loader.css">
+    <link rel="stylesheet" href="../css/normalize.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/panier.css">
+    <link rel="icon" href="../images/logo_yellow.png" type="image/png">
+</head>
+
+<body onload="loadHeaderFooter()">
+    
+    <div class="loader-container">
+        <div class="loader"></div>
+    </div>
+    
+    <div id="header"></div> 
+
+       
+    <h2 id="panier-titre">Mon Panier</h2>
+    <section id="totalPanier">
+        <template id="template">
+            <div class="voyagePanier">
+                <h1>{{nom}}</h1>
+                <img src="../images/{{image1}}" alt="{{nom}}">
+                <h2>{{total_price}}€</h2>
+                <button class="supprimerVoyage" data-nom="{{nom}}" onclick="removeVoyageFromPanier(this.getAttribute('data-nom'))">Supprimer</button>
+            </div>
+        </template>
+    </section>
+
+
+    <section id="finValidation">
+        <p id="prixPanier">Mon panier est vide :(</p>
+        <a class="validerVoyage" id='validerVoyage' href="confirmation.html">Confirmer ma commande</a>
+    </section>
+
+    <div id="footer"></div>
+
+</body>
+
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulaire</title>
+
+  <script src="../js/loader.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script src="../js/header_footer.js" defer></script>
+  <script src="../js/confirmation.js" defer></script>
+
+  <link rel="stylesheet" href="../css/loader.css">
+  <link rel="stylesheet" href="../css/normalize.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/confirmation.css">
+  <link rel="icon" href="../images/logo_yellow.png" type="image/png">
+</head>
+
+<body id="test" onload="loadHeaderFooter()" onclick="checkInput()">
+
+  <div class="loader-container">
+    <div class="loader"></div>
+  </div>
+
+  <div id="header"></div>
+
+  <!-- multistep form -->
+  <form id="msform">
+    <!-- progressbar -->
+    <ul id="progressbar">
+      <li class="active">Informations Voyageur</li>
+      <li>Coordonnée</li>
+      <li>Donnée bancaire</li>
+    </ul>
+    <!-- fieldsets -->
+    <fieldset>
+      <h2 class="fs-title">Informations Voyageur</h2>
+      <h3 class="fs-subtitle">Voyageur référant</h3>
+      <h3 class="fs-subtitle1">Genre :</h3>
+      <span class="radio-group">
+        <span>
+        <label class="fs-subtitle2" for="M">M</label>
+        <input type="radio" id="M" name="sexe2" value="M">
+        </span>
+        <span>
+        <label class="fs-subtitle2" for="Mme">Mme</label>
+        <input type="radio" name="sexe2" id="Mme" value="Mme">
+        </span>
+      </span>
+      <input type="text" name="Nom" placeholder="Nom" />
+      <input type="text" name="Prénom" placeholder="Prénom" />
+      <h3 class="fs-subtitle1">Date de naissance :</h3>
+      <input type="date" name="date" placeholder="Date de naissance" />
+      <input type="button" name="next" class="next action-button" value="Suivant" />
+    </fieldset>
+    
+    <fieldset>
+      <h2 class="fs-title">Coordonée</h2>
+      <h4 class="fs-subtitle1">Genre :</h4>
+      <span class="radio-group">
+        <span>
+        <label class="fs-subtitle2" for="M">M</label>
+        <input type="radio" id="M" name="sexe2" value="M">
+        </span>
+        <span>
+        <label class="fs-subtitle2" for="Mme">Mme</label>
+        <input type="radio" name="sexe2" id="Mme" value="Mme">
+        </span>
+      </span>
+      <input type="text" name="Nom" placeholder="Nom" />
+      <input type="text" name="Prénom" placeholder="Prénom" />
+      <input type="email" placeholder="ex : jean.dupont@gmail.com" size=27>
+      <h4 class="fs-subtitle1">Adresse :</h4>
+      <input type="text" name="adresse" placeholder="Numéro et nom de rue" />
+      <input type="text" name="adresse" placeholder="Commune" />
+      <input type="button" name="previous" class="previous action-button" value="Retour" />
+      <input type="button" name="next" class="next action-button" value="Suivant" />
+    </fieldset>
+
+    <fieldset>
+      <h2 class="fs-title">Donnée Bancaire</h2>
+      <h3 class="fs-subtitle">Information pour le règlement</h3>
+      <input type="text" placeholder="Numéro carte bancaire" maxlength="16"> <br>
+      <input type="text" placeholder="Date d'exp. (MM/AA)" maxlength="5">
+      <input type="text" placeholder="Cryptogramme (XXX)" maxlength="3">
+      <input type="button" name="previous" class="previous action-button" value="Retour" />
+      <a href="validation.html" class="submit action-button" target="_top" onclick="viderPanier()">Confirmer</a>
+    </fieldset>
+  </form>
+
+  <div id="footer"></div>
+
+</body>
+
+</html>
